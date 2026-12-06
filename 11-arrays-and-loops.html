@@ -32,16 +32,75 @@
       console.log(i);
     }
   */
+ /*
     const todolist = [
       'make dinner',
       'wash dishes',
       'watch youtube'
     ];
-    for (let index = 0;i<=todolist.length-1; index++){
-      console.log(index);
+    for (let i = 0;i<=todolist.length; i++){
+      const value = todolist[i];
+      console.log(value);
     }
+    */
+   /*
+  const nums = [1,1,3];
+  let total=0;
+  for(let i=0; i<nums.length; i++ ){
+    const num = nums[i];
+    total += num;
+  
+  }
+  console.log(total);
+
+  const numsdouble=[];
+  for(let i=0;i<nums.length;i++){
+    const num = nums[i];
+    numsdouble.push(num*2);
+  }
+  console.log(numsdouble)
+  */
+ const array1 = [1,2,3];
+ const array2 = array1.slice();
+ array2.push(4);
+ console.log(array2);
+ console.log(array1);
+
+ const [firstvalue,secondvalue] = [1,2,3];
+ 
+ for (let i=1;i<=10; i++){
+  console.log(i);
+  if(i===6);
+  break;
+
+ }
 
 
+ let i= 1;
+ while(i<=10){
+  if(i%3 === 0){
+    i++;
+    continue;
+
+  }
+  console.log(i);
+  i++;
+ }
+  function dublearray(nums){
+   
+    const numsdoubled = [];
+    for (let i=0; i<nums.length;i++){
+      const num = nums[i];
+      if(num === 0){
+        return numsdoubled;
+      }
+      numsdoubled.push(num*2);
+
+    }
+    return numsdoubled;
+  }
+  console.log(doublearray([1,1,3]));
+  console.log(doublearray([2,2,5,0,5]));
   </script>
 </body>
 </html>
